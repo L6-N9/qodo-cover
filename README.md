@@ -268,6 +268,7 @@ See [Contributing](CONTRIBUTING.md) for more information on how to contribute to
 * [Repo Coverage](docs/repo_coverage.md)
 * [Top Level Sequence Diagram](docs/top_level_sequence_diagram.md)
 * [Usage Examples](docs/usage_examples.md)
+* [GitHub Organization Setup](docs/github_setup.md)
 
 
 ## Roadmap
